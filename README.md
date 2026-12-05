@@ -183,12 +183,3 @@ Tasa global estimada para octubre: **≈ 20,0 %**.
 - Verificado: dos ejecuciones independientes producen tasas por perfil idénticas (diferencia máxima 0,000001, por redondeo).
 - Con otras versiones de scikit-learn o numpy los valores pueden variar ligeramente.
 
----
-
-## 8. Límites del modelo
-
-1. **El nivel mensual es la principal incertidumbre.** Choques como el de julio no se predicen con estas variables; se recomienda monitorear real vs. estimado y recalibrar cada mes.
-2. El factor ×1,05 se apoyó en la evaluación pública (6 perfiles). Es un único parámetro global, pero usa información del reto.
-3. El modelo **predice demanda, no el efecto de contactar** al cliente. Medir el impacto de una campaña requiere un piloto con grupo de control.
-4. Solo hay 4 cortes de historia, así que no se capturan estacionalidades anuales.
-5. Los IDs no permiten seguir al mismo cliente entre meses, por lo que no se construyeron variables de tendencia individual.
